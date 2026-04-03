@@ -409,7 +409,8 @@ namespace CallOfTheWild
                     CallOfTheWild.Hinterlander.createHinterlanderClass();
                     CallOfTheWild.HolyVindicator.createHolyVindicatorClass();
                     CallOfTheWild.DawnflowerAnchorite.createDawnflowerAnchoriteClass();
-                    
+                    CallOfTheWild.Assassin.createAssassinClass();
+
                     CallOfTheWild.Archetypes.Rake.create();
                     CallOfTheWild.Archetypes.OverwhelmingSoul.create();
                     CallOfTheWild.Archetypes.KineticChirurgeion.create();
