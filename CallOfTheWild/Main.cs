@@ -419,6 +419,9 @@ namespace CallOfTheWild
                     CallOfTheWild.Archetypes.GraveWarden.create();
                     CallOfTheWild.Archetypes.Toxicant.create();
                     CallOfTheWild.Archetypes.Swashbuckler.create();
+                    CallOfTheWild.Archetypes.Spy.create();
+                    CallOfTheWild.Races.Changeling.create();
+                    CallOfTheWild.VeranaFeatures.create();
                     CallOfTheWild.MysticTheurgeFix.load();
                     CallOfTheWild.AnimalCompanionLevelUp.AddPet_TryLevelUpPet_Patch.init();
 
